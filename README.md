@@ -82,3 +82,23 @@ This repository provides the computational scripts used to generate the graphica
 ## Authors
 
 Contributions to the graphical analyses were made by the authors of the systematic review.
+
+## Data Availability
+
+The graphical analyses presented in this repository are based on a shared dataset compiled during the systematic review.
+
+The dataset and its availability are subject to the applicable data-sharing permissions and conditions.
+
+## Computational Reproducibility
+
+The notebooks are provided as supplementary computational material associated with the systematic review.
+
+Further documentation and verification of computational reproducibility may be incorporated as the repository is updated.
+
+## Software and Tools
+
+The analyses were developed in Python using the libraries listed in `requirements.txt`. The notebooks are compatible with Google Colab and Jupyter Notebook, subject to the availability of the required input data and dependencies.
+
+## Repository Updates
+
+This repository may be updated to improve documentation, computational reproducibility, and compatibility with the software environments used to generate the figures.
