@@ -43,11 +43,28 @@ This notebook contains the code used to generate:
 
 - **Figure 7:** Temporal evolution of mentions of (A) metabolic functions and (B) ecological interactions, shown in cumulative proportion charts.
 
-## Requirements
+## Requirements and Dependencies
 
 The analyses were developed using Python and Jupyter Notebook / Google Colab.
 
-The required Python libraries and their versions should be specified according to the dependencies used in each notebook.
+The following Python libraries are required:
+
+- pandas
+- numpy
+- matplotlib
+- seaborn
+- scipy
+- scikit-learn
+- networkx
+- plotly
+
+### Installation
+
+The dependencies can be installed using pip:
+
+```bash
+pip install pandas numpy matplotlib seaborn scipy scikit-learn networkx plotly
+```
 
 ## Usage
 
@@ -65,4 +82,3 @@ This repository provides the computational scripts used to generate the graphica
 ## Authors
 
 Contributions to the graphical analyses were made by the authors of the systematic review.
-
